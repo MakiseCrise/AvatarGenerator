@@ -1,0 +1,22 @@
+# 数据集目录
+data/
+.data
+
+# 模型检查点（太大）
+outputs/checkpoints/
+
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# 环境
+.env
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
